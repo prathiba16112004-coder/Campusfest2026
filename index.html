@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusFest 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#6a11cb,#2575fc);
+      color:white;
+      overflow-x:hidden;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 8%;
+      background:rgba(255,255,255,0.08);
+      backdrop-filter:blur(10px);
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav h1{
+      font-size:30px;
+      font-weight:700;
+    }
+
+    nav ul{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ffe066;
+    }
+
+    .hero{
+      min-height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h2{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      max-width:700px;
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    .btn{
+      margin-top:30px;
+      padding:14px 35px;
+      border:none;
+      border-radius:30px;
+      background:#ffe066;
+      color:#222;
+      font-size:18px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+      text-decoration:none;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+      background:white;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-top:50px;
+      margin-bottom:30px;
+    }
+
+    .events{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      padding:40px 8%;
+    }
+
+    .card{
+      background:white;
+      color:#222;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.4s;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      margin:15px 0;
+      font-size:25px;
+    }
+
+    .card p{
+      line-height:1.7;
+    }
+
+    .timer{
+      text-align:center;
+      margin:50px 20px;
+    }
+
+    #countdown{
+      font-size:35px;
+      font-weight:700;
+      margin-top:20px;
+      color:#ffe066;
+    }
+
+    .form-section{
+      padding:50px 8%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    form{
+      width:100%;
+      max-width:550px;
+      background:white;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    form h2{
+      color:#222;
+      text-align:center;
+      margin-bottom:25px;
+    }
+
+    input,select{
+      width:100%;
+      padding:14px;
+      margin:12px 0;
+      border-radius:10px;
+      border:1px solid #ccc;
+      font-size:16px;
+    }
+
+    button{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:10px;
+      background:#6a11cb;
+      color:white;
+      font-size:18px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#2575fc;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:rgba(0,0,0,0.2);
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:40px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+    }
+  </style></head>
+<body>  <nav>
+    <h1>CampusFest 2026</h1><ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#events">Events</a></li>
+  <li><a href="#register">Register</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+
+  </nav>  <section class="hero" id="home">
+    <h2>Welcome to CampusFest 2026 🎉</h2><p>
+  Join the biggest college cultural and technical event of the year.
+  Participate in exciting competitions, showcase your talents,
+  and enjoy an unforgettable experience with friends.
+</p>
+
+<a href="#register" class="btn">Register Now</a>
+
+  </section>  <h2 class="section-title" id="events">Our Events</h2>  <section class="events"><div class="card">
+  <h3>💻 Coding Challenge</h3>
+  <p>
+    Test your programming skills and compete with the best coders.
+  </p>
+</div>
+
+<div class="card">
+  <h3>🕺 Dance Battle</h3>
+  <p>
+    Show your moves and win exciting prizes in the dance competition.
+  </p>
+</div>
+
+<div class="card">
+  <h3>📄 Paper Presentation</h3>
+  <p>
+    Present innovative ideas and technical projects confidently.
+  </p>
+</div>
+
+<div class="card">
+  <h3>🎮 Gaming Tournament</h3>
+  <p>
+    Battle against gamers and become the ultimate gaming champion.
+  </p>
+</div>
+
+  </section>  <section class="timer">
+    <h2 class="section-title">Event Countdown ⏳</h2><div id="countdown"></div>
+
+  </section>  <section class="form-section" id="register"><form>
+  <h2>Event Registration Form</h2>
+
+  <input type="text" placeholder="Enter Your Name" required>
+
+  <input type="email" placeholder="Enter Your Email" required>
+
+  <input type="text" placeholder="Enter College Name" required>
+
+  <select required>
+    <option value="">Select Event</option>
+    <option>Coding Challenge</option>
+    <option>Dance Battle</option>
+    <option>Paper Presentation</option>
+    <option>Gaming Tournament</option>
+  </select>
+
+  <button type="submit">Submit Registration</button>
+</form>
+
+  </section>  <footer id="contact">
+    <p>
+      CampusFest 2026 | Contact: campusfest@gmail.com | Madurai
+    </p>
+  </footer>  <script>
+    const countdown=document.getElementById('countdown');
+
+    const eventDate=new Date('June 30, 2026 09:00:00').getTime();
+
+    setInterval(()=>{
+
+      const now=new Date().getTime();
+      const distance=eventDate-now;
+
+      const days=Math.floor(distance/(1000*60*60*24));
+      const hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+      const minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+      const seconds=Math.floor((distance%(1000*60))/1000);
+
+      countdown.innerHTML=`${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+    },1000);
+  </script></body>
+</html>
